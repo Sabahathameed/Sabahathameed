@@ -1,151 +1,169 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=38&duration=3500&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Hi+👋,+I'm+Sabahat;AI+Developer;Software+Engineer;Building+Intelligent+Applications" />
-</h1>
+# <h1 align="center">Hi, I'm Sabahat</h1>
 
 <h3 align="center">
- AI Developer |  Software Engineer |  LLM Enthusiast |  Lifelong Learner
+AI Developer • Software Engineer • Building Intelligent Applications
 </h3>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=Sabahathameed&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/Sabahathameed?style=for-the-badge&logo=github&color=blue"/>
-<img src="https://img.shields.io/github/stars/Sabahathameed?style=for-the-badge&logo=github&color=yellow"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=34&duration=3500&pause=1000&color=00C2FF&center=true&vCenter=true&width=800&lines=Artificial+Intelligence;Software+Engineering;Full+Stack+Development;Always+Learning+Something+New" />
 </p>
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3"/>
+</p>
+
+## About Me
+
+<img align="right" width="340" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
+
+I am a Computer Science student passionate about developing intelligent software that solves real-world problems. My interests lie at the intersection of Artificial Intelligence, backend engineering, and software architecture.
+
+I enjoy designing AI-powered applications, experimenting with Large Language Models, and transforming ideas into practical software solutions.
+
+Current areas of interest include:
+
+- Artificial Intelligence
+- Intelligent Automation
+- Software Engineering
+- Backend Development
+- Full-Stack Development
+- System Design
+
+<br>
 
 ---
 
-#  About Me
+## Technology Stack
 
-<img align="right" width="350" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
+### Programming Languages
 
- Passionate about Artificial Intelligence and Software Development
+Building scalable applications with modern programming languages.
 
- Building intelligent applications powered by LLMs
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,java,javascript,sql,html,css,php&perline=8"/>
+</p>
 
- Interested in Automation, AI Agents & Full Stack Development
-
- Constantly learning new technologies
-
- Open to Remote Opportunities
+| Technology | What I Use It For |
+|------------|-------------------|
+| **Python** | Artificial Intelligence, automation, backend services, scripting, APIs |
+| **C++** | High-performance software, game development, object-oriented programming |
+| **Java** | Desktop software and enterprise programming |
+| **JavaScript** | Interactive web applications |
+| **SQL** | Database design, optimization, and data management |
+| **HTML / CSS / PHP** | Building modern web applications |
 
 ---
 
-#  Tech Stack
+### AI & Intelligent Systems
 
-### Languages
+Designing applications capable of understanding, retrieving, and generating information.
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,java,javascript,sql"/>
-</p>
-
-### Frameworks
-
-<p>
-<img src="https://skillicons.dev/icons?i=flask,streamlit"/>
-</p>
-
-### AI / ML
-
-<p>
+<p align="center">
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai)
 
-![FAISS](https://img.shields.io/badge/FAISS-009688?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/Large_Language_Models-6E44FF?style=for-the-badge)
 
-![RAG](https://img.shields.io/badge/RAG-FF6B6B?style=for-the-badge)
+![RAG](https://img.shields.io/badge/Retrieval_Augmented_Generation-FF6B6B?style=for-the-badge)
 
-![LLMs](https://img.shields.io/badge/LLMs-7B61FF?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS_Vector_Search-009688?style=for-the-badge)
+
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-FF9800?style=for-the-badge)
 
 </p>
 
-### Tools
+I use these technologies to build:
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,mysql,vscode"/>
-</p>
-
----
-
-#  Featured Projects
-
-###  SafeX AI FAQ Chatbot
-
-> AI-powered chatbot using **Python**, **FAISS**, **LLMs**, and **Streamlit**.
-
- Features
-
-- Semantic Search
-- RAG Architecture
-- Intelligent Responses
-- Fast Retrieval
+- Intelligent chatbots
+- AI-powered search systems
+- Retrieval-Augmented Generation (RAG) applications
+- Business automation tools
+- AI assistants
 
 ---
 
-###  AI Lead Qualification System
+### Frameworks
 
-LLM-powered sales assistant that automatically scores and classifies leads.
-
- Tech
-
-Python • AI • Automation • LLM
-
----
-
-###  Sonic the Hedgehog Recreation
-
-Classic Sonic recreated in **C++ & SFML**
-
-✔ Physics
-
-✔ Enemies
-
-✔ Collectibles
-
-✔ Multiple Levels
-
-✔ OOP Architecture
-
----
-
-# 📈 GitHub Analytics
+Modern frameworks for developing scalable applications.
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sabahathameed&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sabahathameed&layout=compact&theme=tokyonight&hide_border=true"/>
-
+<img src="https://skillicons.dev/icons?i=flask"/>
 </p>
 
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sabahathameed&theme=tokyonight&hide_border=true"/>
-
-</p>
+| Framework | Purpose |
+|-----------|---------|
+| **Flask** | REST APIs, backend services, scalable web applications |
+| **Streamlit** | Interactive AI dashboards and rapid web application development |
 
 ---
 
-#  GitHub Trophies
+### Development Tools
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Sabahathameed&theme=discord&margin-w=15&margin-h=15&no-frame=true"/>
-
+<img src="https://skillicons.dev/icons?i=git,github,mysql,vscode&perline=4"/>
 </p>
+
+Git • GitHub • MySQL • Visual Studio Code
 
 ---
 
-#  Contribution Graph
+## Featured Projects
 
-<p align="center">
+### SafeX AI FAQ Chatbot
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sabahathameed&theme=tokyo-night"/>
+An AI-powered virtual assistant that delivers intelligent responses using semantic search, vector databases, and Retrieval-Augmented Generation.
 
-</p>
+**Core Technologies**
+
+Python • Streamlit • FAISS • LLMs • RAG
 
 ---
 
-#  Connect With Me
+### AI Lead Qualification System
+
+An intelligent lead scoring platform that analyzes customer inquiries, qualifies prospects using AI, and recommends the most appropriate next action.
+
+**Core Technologies**
+
+Python • Artificial Intelligence • LLMs • Automation
+
+---
+
+### Sonic the Hedgehog Recreation
+
+A recreation of the classic Sonic platformer developed using C++ and SFML, featuring custom game mechanics, object-oriented architecture, enemies, collectibles, and multiple levels.
+
+**Core Technologies**
+
+C++ • SFML • OOP • Game Development
+
+---
+
+## Currently Learning
+
+<table>
+<tr>
+<td width="50%">
+
+- AI Agents
+- React
+- Cloud Deployment
+
+</td>
+
+<td width="50%">
+
+- Backend System Design
+- Advanced AI Workflows
+- Software Architecture
+
+</td>
+</tr>
+</table>
+
+---
+
+## Connect
 
 <p align="center">
 
@@ -163,20 +181,6 @@ Classic Sonic recreated in **C++ & SFML**
 
 </p>
 
----
-
 <p align="center">
-
-###  Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-</p>
-
----
-
-<p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:00C2FF,100:00FFAA&height=120&section=footer"/>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=gradient&section=footer"/>
 </p>
